@@ -1,0 +1,57 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-canvas: #FFFFFF;
+  --color-stone: #F4F4F0;
+  --color-anchor-dark: #121826;
+  --color-brand: #0F766E;
+  --color-brand-hover: #115E59;
+  --color-teal-tint: #F0FDFA;
+  --color-amber: #F59E0B;
+  --color-ink: #121826;
+  --color-muted: #4B5563;
+  --color-border-crisp: #E5E7EB;
+
+  --font-display: var(--font-space-grotesk), system-ui, sans-serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --radius-card: 1rem;
+  --radius-anchor: 1.5rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+  }
+}
+
+.shadow-anchor {
+  box-shadow: 0 25px 50px -12px rgba(18, 24, 38, 0.25);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.below-fold {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 600px;
+}
